@@ -12,3 +12,13 @@ Through this assignment, I will demonstrate the following:
 - implementing lists
 - using links & images
 - and committing messages to github
+
+Below is a template for creating commit messages:
+
+Reference Number or Commit Title
+Author: Jonny C <jonnyc@gmail.com>
+Date: DD Month Year, 00:00am/pm
+
+Commit message body. Explain what completed, as well
+as what problem existed prior to the change, and finally,
+if applicable, what implementations resolved the issue.
